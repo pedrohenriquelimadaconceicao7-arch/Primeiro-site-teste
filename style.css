@@ -1,0 +1,17 @@
+body {
+  background-color: #111;
+  color: #eee;
+  font-family: Arial, Sans-Serif;
+  text-align: center;
+  padding-top: 100px;
+}
+
+button {
+  background-color: #0f0;
+  border: 10px 20px;
+  font-size: 16px;
+  cursor: pointer;
+}
+button:hover {
+  background-color: #0a0;
+}
